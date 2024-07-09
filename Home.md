@@ -1,9 +1,8 @@
-1. How to claim territory
+1. [How to claim territory](https://github.com/JustinMartinDev/gta-territory-control/wiki/How-to-claim-contest-a-territory)
 2. How to contest already controlled territory
 3. Advantage to controlling territory
 4. Keep controlled territory
 5. Territory protection
-
 
 This repository provides scripts to create a territory control system in GTA.
 
