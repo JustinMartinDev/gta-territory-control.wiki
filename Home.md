@@ -1,3 +1,10 @@
+1. How to claim territory
+2. How to contest already controlled territory
+3. Advantage to controlling territory
+4. Keep controlled territory
+5. Territory protection
+
+
 This repository provides scripts to create a territory control system in GTA.
 
 In GTA map, the scripts will generate some hexagon zones like the game Foxhole :
@@ -10,5 +17,4 @@ Each territory can have 2 states :
 
 You will be able to configure the hexagon size, and after, please don't hesitate to remove some territory (hexagon) you don't want. Because it makes no sense to put territory near companies, police offices, ...
 
-See more :
 
