@@ -1,5 +1,3 @@
-# Concept
-
 This repository provides scripts to create a territory control system in GTA.
 
 In GTA map, the scripts will generate some hexagon zones like the game Foxhole :
