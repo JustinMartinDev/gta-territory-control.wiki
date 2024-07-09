@@ -8,5 +8,5 @@ In GTA map, the scripts will generate some pentagon zones like the game Foxhole 
 
 Each territory can have 2 states :
 - controlled (I use the colors green, yellow and blue to display them)
-- uncontrolled (I use the color grey to display it)
+- uncontrolled (I use the color gray to display it)
 
