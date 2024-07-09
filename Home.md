@@ -2,7 +2,7 @@
 2. How to contest already controlled territory
 3. Advantage to controlling territory
 4. Keep controlled territory
-5. Territory protection
+5. [Protected territory](https://github.com/JustinMartinDev/gta-territory-control/wiki/Protected-territory)
 
 This repository provides scripts to create a territory control system in GTA.
 
