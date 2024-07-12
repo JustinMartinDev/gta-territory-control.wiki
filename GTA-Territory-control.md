@@ -1,3 +1,7 @@
+`Territory control` est un ensemble de scripts (`lua`) permettant de gérer un système de guerre de territoire sur GTA 5. L'objectif de ce projet n'est pas de vous fournir une solution clé en main à intégrer sur vos serveurs, mais plutôt une conception. Vous devrez ainsi reprendre certaines parti de script, et les réadapter.
+
+## Sommaire
+1. Les territoires
 1. [How to claim territory](https://github.com/JustinMartinDev/gta-territory-control/wiki/How-to-claim-contest-a-territory)
 2. How to contest already controlled territory
 3. Advantage of controlling territory
