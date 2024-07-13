@@ -6,6 +6,8 @@ L'une des premières étapes est de définir des territoires sur votre cartes, p
 
 Sur chaque territoire, on associe une variable `owner` si `null` alors le territoire est considéré comme "non revendiqué".
 
+Dans chaque territoire, on retrouve un PNJ qui propose une "quête" pour le revendiquer
+
 
 1. [How to claim territory](https://github.com/JustinMartinDev/gta-territory-control/wiki/How-to-claim-contest-a-territory)
 2. How to contest already controlled territory
