@@ -25,5 +25,6 @@ Vous ne pouvez pas tenter de prendre le contrôle de plusieurs territoires simul
 
 Il faudrait, après la première attaque d'une zone déjà revendiquée, prévenir le propriétaire qu'une personne tente de récupérer sa zone.
 
-## Les avantages à contrôler un territoire revendiqué
+## Les avantages à contrôler un territoire
 
+Avoir un ou plusieurs territoire de revendiquer donne des avantages spécifique
