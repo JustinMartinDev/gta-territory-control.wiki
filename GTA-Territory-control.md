@@ -27,4 +27,4 @@ Il faudrait, après la première attaque d'une zone déjà revendiquée, préven
 
 ## Les avantages à contrôler un territoire
 
-Avoir un ou plusieurs territoire de revendiquer donne des avantages spécifique
+Avoir un ou plusieurs territoires de revendiquée donne des avantages spécifiques
