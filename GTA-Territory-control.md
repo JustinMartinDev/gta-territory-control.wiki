@@ -27,4 +27,9 @@ Il faudrait, après la première attaque d'une zone déjà revendiquée, préven
 
 ## Les avantages à contrôler un territoire
 
-Avoir un ou plusieurs territoires de revendiquée donne des avantages spécifiques
+Avoir un ou plusieurs territoires de revendiquée peut donner plusieurs avantages à vous de voir
+
+Voici une liste non exhaustive de choses que j'ai pu imaginer :
+- Un pourcentage de chance d'être notifié si une entité braque un commerce dans votre zone
+- Un pourcentage de chance d'être notifié si une entité deal dans votre zone
+- Un pourcentage de chance d'être notifié si une entité vole un véhicule dans votre zone
