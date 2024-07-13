@@ -4,7 +4,7 @@
 
 L'une des premières étapes est de définir des territoires sur votre cartes, pour mon cas j'ai utilisé la librairie [PolyZone](https://github.com/mkafrin/PolyZone) pour le faire.
 
-La map de GTA contient  
+Sur chaque territoire on associe une variable `owner`   
 
 
 1. [How to claim territory](https://github.com/JustinMartinDev/gta-territory-control/wiki/How-to-claim-contest-a-territory)
