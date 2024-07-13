@@ -23,6 +23,8 @@ Si le territoire est déjà revendiqué par un autre `owner` vous devrez effectu
 
 Vous ne pouvez pas tenter de prendre le contrôle de plusieurs territoires simultanément. Un timer de 72h se lance dès que vous acceptez la première quête d'un PNJ. Vous ne pourrez plus qu'interagir avec ce dernier pour les prochaines 72h.
 
+Il faudrait, après la première attaque d'une zone déjà revendiquée, prévenir le propriétaire qu'une personne tente de récupérer sa zone.
+
 
 
 1. [How to claim territory](https://github.com/JustinMartinDev/gta-territory-control/wiki/How-to-claim-contest-a-territory)
