@@ -25,7 +25,7 @@ Vous ne pouvez pas tenter de prendre le contrôle de plusieurs territoires simul
 
 Il faudrait, après la première attaque d'une zone déjà revendiquée, prévenir le propriétaire qu'une personne tente de récupérer sa zone.
 
-
+## Les avantage à contrôler un territoire revendiqué
 
 1. [How to claim territory](https://github.com/JustinMartinDev/gta-territory-control/wiki/How-to-claim-contest-a-territory)
 2. How to contest already controlled territory
