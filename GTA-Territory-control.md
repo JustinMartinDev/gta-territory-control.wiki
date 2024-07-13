@@ -17,11 +17,12 @@ Dans chaque zone se trouve un PNJ :
  - soit sans marque particulière si son territoire n'est pas revendiqué
  - soit avec les vêtements du `owner` qui a revendiqué la zone
 
-Ce PNJ propose une interaction pour "Revendiquer le quartier", il demandera alors d'effectuer une tâche pour que vous récupériez la zone. 
+Ce PNJ propose une interaction pour "Revendiquer le quartier", il demandera alors d'effectuer une ou plusieurs tâches pour que vous récupériez la zone. 
 
-Si personne le revendique la zone, 
+Si le territoire est déjà revendiqué par un autre `owner` vous devrez effectue sur 72h trois quêtes à effectuer.
 
-Pour revendiquer un territoire, il vous faut 
+Vous ne pouvez pas tenter de prendre le contrôle de plusieurs territoires simultanément. Un timer de 72h se lance dès que vous acceptez la première quête d'un PNJ. Vous ne pourrez plus qu'interagir avec ce dernier pour les prochaines 72h.
+
 
 
 1. [How to claim territory](https://github.com/JustinMartinDev/gta-territory-control/wiki/How-to-claim-contest-a-territory)
