@@ -1,12 +1,27 @@
-`Territory control` est un ensemble de scripts (`lua`) permettant de gérer un système de guerre de territoire sur GTA 5. L'objectif de ce projet n'est pas de vous fournir une solution clé en main à intégrer sur vos serveurs, mais plutôt une conception. Vous devrez ainsi reprendre certaines parti de script, et les réadapter.
+`Territory control` est un ensemble de scripts (`lua`) permettant de gérer un système de guerre de territoire sur GTA 5. L'objectif de ce projet n'est pas de vous fournir une solution clés en main à intégrer sur vos serveurs, mais plutôt une conception. Vous devrez ainsi reprendre certains bouts de script, et les réadapter.
 
 ## Les territoires
 
-L'une des premières étapes est de définir des territoires sur votre cartes, pour mon cas j'ai utilisé la librairie [PolyZone](https://github.com/mkafrin/PolyZone) pour le faire.
+L'une des premières étapes est de définir des territoires sur votre carte, pour mon cas, j'ai utilisé la librairie [PolyZone](https://github.com/mkafrin/PolyZone) pour le faire.
 
 Sur chaque territoire, on associe une variable `owner` si `null` alors le territoire est considéré comme "non revendiqué".
 
 Dans chaque territoire, on retrouve un PNJ qui propose une "quête" pour le revendiquer
+
+## Revendiquer un territoire 
+
+Vous pouvez revendiquer un territoire "libre" (dont le `owner` est `null`).
+Vous pouvez revendiquer un territoire contrôlé par un autre `owner` que vous uniquement si vous possédez plus de la moitié des territoires autour.
+
+Dans chaque zone se trouve un PNJ :
+ - soit sans marque particulière si son territoire n'est pas revendiqué
+ - soit avec les vêtements du `owner` qui a revendiqué la zone
+
+Ce PNJ propose une interaction pour "Revendiquer le quartier", il demandera alors d'effectuer une tâche pour que vous récupériez la zone. 
+
+Si personne le revendique la zone, 
+
+Pour revendiquer un territoire, il vous faut 
 
 
 1. [How to claim territory](https://github.com/JustinMartinDev/gta-territory-control/wiki/How-to-claim-contest-a-territory)
@@ -16,6 +31,8 @@ Dans chaque territoire, on retrouve un PNJ qui propose une "quête" pour le reve
 5. [Protected territory](https://github.com/JustinMartinDev/gta-territory-control/wiki/Protected-territory)
 
 This repository provides scripts to create a territory control system in GTA.
+
+
 
 In GTA map, the scripts will generate some hexagon zones like the game Foxhole :
 
